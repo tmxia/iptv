@@ -1,6 +1,6 @@
 {
   "mytv-tv.apk": "v3.0.0.252,2026-12-08",
-  "mytv-tv-beta.apk": "v3.0.0.251,2026-12-07",
+  "mytv-tv-beta.apk": "v3.0.0.253,2026-12-12",
   "leanback.apk": "v5.0.2,2026-03-22",
   "mobile.apk": "v5.0.2,2026-03-20",
   "leanback-pro.apk": "v3.9.3,2026-01-22",
