@@ -1,6 +1,6 @@
 # 应用版本列表
 
-最后更新: 2026-12-24 13:21:17 (北京时间)
+最后更新: 2026-12-24 13:27:02 (北京时间)
 
 ## 应用
 
@@ -9,7 +9,7 @@
 | <div>plus_mod.apk</div><div><small>[下载](https://raw.githubusercontent.com/tmxia/iptv/main/apk/plus_mod.apk)</small></div> | 73.07 | v13.4.6.2 | 2026-12-24 |
 | <div>karing-win.zip</div><div><small>[下载](https://raw.githubusercontent.com/tmxia/iptv/main/apk/karing-win.zip)</small></div> | 72.24 | v1.2.29.3211 | 2026-12-24 |
 | <div>karing.apk</div><div><small>[下载](https://raw.githubusercontent.com/tmxia/iptv/main/apk/karing.apk)</small></div> | 58.30 | v1.2.29.3211 | 2026-12-24 |
-| <div>mytv-tv-beta.apk</div><div><small>[下载](https://raw.githubusercontent.com/tmxia/iptv/main/apk/mytv-tv-beta.apk)</small></div> | 34.33 | v3.1.0.256 | 2026-12-21 |
+| <div>mytv-tv-beta.apk</div><div><small>[下载](https://raw.githubusercontent.com/tmxia/iptv/main/apk/mytv-tv-beta.apk)</small></div> | 34.33 | v3.1.0.257 | 2026-12-24 |
 | <div>serverbox.apk</div><div><small>[下载](https://raw.githubusercontent.com/tmxia/iptv/main/apk/serverbox.apk)</small></div> | 59.77 | v1.0.2155 | 2026-12-20 |
 | <div>github.zip</div><div><small>[下载](https://raw.githubusercontent.com/tmxia/iptv/main/apk/github.zip)</small></div> | 17.23 | v1.289.1 | 2026-12-19 |
 | <div>25.12_luci-passwall.zip</div><div><small>[下载](https://raw.githubusercontent.com/tmxia/iptv/main/apk/25.12_luci-passwall.zip)</small></div> | .85 | 26.12.13-1 | 2026-12-13 |
